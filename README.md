@@ -47,3 +47,15 @@ Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy RemoteSigned
 ---
 
 <p align="center"><i>Material didático desenvolvido como Professor de Programação, Informática e Robótica.</i></p>
+
+---
+
+## ⭐ Gostou do projeto?
+
+Se estes scripts te ajudaram, deixe uma estrela — isso ajuda outros administradores e estudantes a encontrarem o repositório.
+
+### 🔗 Outros projetos relacionados
+
+⚡ [BadUSB](https://github.com/Eduardo00073/badusb) — scripts e payloads para dispositivos BadUSB voltados a testes de segurança.
+
+🛡️ [Cybersecurity Labs](https://github.com/Eduardo00073/cybersecurity-labs) — laboratórios práticos de segurança cibernética.
